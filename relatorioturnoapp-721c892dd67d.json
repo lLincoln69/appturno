@@ -1,0 +1,13 @@
+{
+  "type": "service_account",
+  "project_id": "relatorioturnoapp",
+  "private_key_id": "721c892dd67d6d332d30ad1c32eed997f982b57c",
+  "private_key": "-----BEGIN PRIVATE KEY-----MIIEvgIBADANBgkqhkiG9w0BAQEFAASCBKgwggSkAgEAAoIBAQCUdsUjMIJe+G2aa4u8935nGwaiFrFEQFyk2sQveTUvr7/hb+ClYd5XT+17tUOWUZQw1iJU/uVLod/lCDv0ncb0wat4i9GtDwjrymPFjnt0s17/YyArnAnTxAjsVr7N92hzWNr2tRCIYDaqd+V20K0sM7GmAUxFQM5xo2SybNBJkW+W5u3AIhifwDtVTnK8BRDplKI39vaNyMbWqrwCHA12WP38nojRJhghiUuuvcYAsf34ifW7pdLPBmstfoHfKgWnlfasfd80BU134yRsW7LWFzVB0BN327V+h8ie2u1hTaE0cuM3hH2zQTXpCDtg12FdLeZa9TUjSuSHCjZpUcYzAgMBAAECggEAD79fXsGs+nTgb1I8AsG/wyD/PZ8pk2M+UHAyAhUZuqKqODfdPL2aT2mXd5k8/4tMrDdycdCNss2LSahrb6FyspB+Zy1xgqlHGXegyJo55yGFkJJLncSR2EgBaEw1NfSpvB5vL176T3ThJ4jLKqSs0bT0AXc+x1O98hjSPAjFuR/OOhOQUkT/r2hhjaURyMyFn3iXsyiwCmlvC1Bfa6T4U/Jm/+uGgIG4naMNQlQCXFjSjDQYIUhD+HiohbnTt1BFQylg57NJ78UIhdiKpBH0jWEky1YCtZyb7ynH/PclTdcjexw8PK9kz8sjzyZurXiUU81NEONzNuRbelD9SbizwQKBgQDD3KJL5D6B37i/QUdGFaCj/e7vJKEpzendyAebwXGqxNQ/Qyxfswg3O6JE25t+T0n3CzCbqFEm/EKgHX2AwSse346KOmsUF11qe3kSkibyErC2OMeXa6OijDeQDkTe90zGYXtw1xm6LMaiy4JBJBIAqKFlKYK2qCDHCE1MFhYCQQKBgQDCDIJzDvlfmxJCBSn6Z6pTQKwCTHUTnlwHwuzAiig0Xl/BMsUrrQhP4VRsgeJz3yzQVK3f//tzEJeHI+CeFdbQHfogc3c25rS6dnlC3UvD3OCNMiOIMizuqY30hMKIa8qiXBnPxZMpo3aOicQlqNRDW92evVBjjFwhaSPvEWgDcwKBgHcv5095eJQ92UYBamb6uEOzPlgmmTBATwWYOREOWaZKmsJYlUMzRleeIXP3k5r8kw0TsSO3/JJVxhF7gKj+Y8go0KvLOugCA+XNd3LWn36F4yUwTj0V0oETBKjUFhL8uKqsHZsgOlax8rqUTxJm6dGezIAsD5AppbCYm7kmY4RBAoGBAJOVWBGSLe+czUIRE2AzP8OZyDjnVZPaOTxd8Bpv+Sv7KvCRYIxbSZsXUVJFZqmh7z9zZ9qZofBdiiFqFAenrH0Uj4vmxaCnzoSSXp+QF3Obpd09aPDI2IubwS9bWWjQMolRawAu0EI25JB8DwZlZSrlz6RPb7iGo/t1L7M/ldApAoGBALEz7iUCVxTeXfXCGV2V\nrk89Q+bKmJ5chWhoid47l2hILmL4CKK2O6NNSRpnO8zLiLpSSndHGHqqJGgXFMI1rHBTQd/SiR3OyT2VfJGJ0KOnSWb/781ChNUdNuLgIlZnQBpPn78QYSkI4QlBdT0T1BQehIPcVj92RCr378N6rPGE-----END PRIVATE KEY-----",
+  "client_email": "streamlit-turno@relatorioturnoapp.iam.gserviceaccount.com",
+  "client_id": "117531775559970896298",
+  "auth_uri": "https://accounts.google.com/o/oauth2/auth",
+  "token_uri": "https://oauth2.googleapis.com/token",
+  "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
+  "client_x509_cert_url": "https://www.googleapis.com/robot/v1/metadata/x509/streamlit-turno%40relatorioturnoapp.iam.gserviceaccount.com",
+  "universe_domain": "googleapis.com"
+}
