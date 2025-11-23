@@ -19,7 +19,7 @@ st.markdown("Preencha as informações e tire as fotos. As imagens serão enviad
 
 # -----------------------------
 # CARREGAR CREDENCIAIS (st.secrets)
-# -----------------------------
+
 creds_dict = st.secrets.get("google")
 PASTA_PRINCIPAL_ID = st.secrets["google"].get("drive_folder_id")
 
